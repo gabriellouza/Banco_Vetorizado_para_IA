@@ -134,7 +134,6 @@ Resultado obtido:
 
 O resultado confirma que a rede Docker foi criada, o volume persistente `pg_data` foi gerado e o container `ia-vector-db` iniciou corretamente.
 
-> Observação: durante a execução apareceu o aviso de que o atributo `version` no `docker-compose.yml` está obsoleto. Esse aviso não impede a execução do projeto, apenas indica que versões mais novas do Docker Compose ignoram esse campo.
 
 ### 2. Verificação do container em execução
 
@@ -247,7 +246,7 @@ O resultado confirma que o container, a rede e o volume foram removidos. Como o 
 | Logs confirmando execução do `init.sql` | Aprovado |
 | Infraestrutura removida com `down -v` | Aprovado |
 
-Com base nos testes executados, a infraestrutura está funcionando corretamente e atende ao objetivo da atividade: disponibilizar um banco PostgreSQL com pgvector em Docker, de forma reproduzível, portável e Plug & Play para projetos de IA.
+Com base nos testes executados, a infraestrutura está funcionando corretamente: disponibilizar um banco PostgreSQL com pgvector em Docker, de forma reproduzível, portável e Plug & Play para projetos de IA.
 
 ---
 
